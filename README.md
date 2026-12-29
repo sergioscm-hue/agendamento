@@ -1,4 +1,4 @@
-# Sistema de Agendamento — Fase 1 (MVP)
+# MarqFast — Sistema de Agendamento (Fase 1 / MVP)
 
 Aplicativo instalável (PWA) para agendamento de serviços com vários prestadores, vários profissionais por prestador,
 serviços encadeados com folga, protocolo e painel do prestador.
