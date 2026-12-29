@@ -1,0 +1,9 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/painel/*
+  X-Frame-Options: DENY
+
+/p/*
+  X-Frame-Options: DENY
